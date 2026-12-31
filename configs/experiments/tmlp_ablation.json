@@ -1,0 +1,17 @@
+{
+  "name": "tmlp_ablation",
+  "description": "TMLP ablation on the locked Quận 10 static split. Same split, seeds, 300-epoch fixed budget and validation checkpoint selection as the existing full-TMLP runs. The three full i5 runs already exist and are skipped.",
+  "scope": {"district_id": 12},
+  "protocol": "static",
+  "seeds": [42, 43, 44],
+  "defaults": {"epochs": 300, "batch_size": 256, "threads": 4, "disable_early_stopping": true, "images_per_item": 5},
+  "runs": [
+    {"model": "tmlp", "variant": "full"},
+    {"model": "tmlp", "variant": "no_tps"},
+    {"model": "tmlp", "variant": "no_topology_loss"},
+    {"model": "tmlp", "variant": "text_only"},
+    {"model": "tmlp", "variant": "image_only"},
+    {"model": "tmlp", "variant": "full", "images_per_item": 1}
+  ],
+  "report_spec": "configs/comparisons/tmlp_ablation.json"
+}

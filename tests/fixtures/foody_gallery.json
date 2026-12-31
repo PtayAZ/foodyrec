@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "total": 3,
+  "data": [
+    {
+      "Id": 660000,
+      "MediaType": 0,
+      "Title": "Ảnh 0",
+      "CreatedOn": "/Date(1704067200000)/",
+      "FullSizeImageUrl": "https://images.example.invalid/gallery-0.jpg"
+    },
+    {
+      "Id": 660001,
+      "MediaType": 0,
+      "Title": "Ảnh 1",
+      "CreatedOn": "/Date(1704153600000)/",
+      "FullSizeImageUrl": "https://images.example.invalid/gallery-1.jpg"
+    },
+    {
+      "Id": 660002,
+      "MediaType": 0,
+      "Title": "Ảnh 2",
+      "CreatedOn": "/Date(1704240000000)/",
+      "FullSizeImageUrl": "https://images.example.invalid/gallery-2.jpg"
+    }
+  ]
+}

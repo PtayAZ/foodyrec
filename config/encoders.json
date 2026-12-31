@@ -1,0 +1,7 @@
+{
+  "description": "Pinned Hugging Face revisions for frozen encoders. These match artifacts/features_static_1c0b70600a3b78a1_i{1,5}/feature_manifest.json. With a local copy in data/pretrained/<name>_<rev12>, feature extraction does not contact the network.",
+  "revisions": {
+    "intfloat/multilingual-e5-small": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "openai/clip-vit-base-patch32": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+  }
+}

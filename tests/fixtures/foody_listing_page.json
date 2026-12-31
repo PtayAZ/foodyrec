@@ -1,0 +1,30 @@
+{
+  "searchUrl": "/ho-chi-minh/dia-diem?page=50",
+  "totalResult": 1000,
+  "searchItems": [
+    {
+      "Id": 990100,
+      "DistrictId": 11,
+      "DetailUrl": "/ho-chi-minh/synthetic-0",
+      "SubItems": [
+        {
+          "Id": 990200,
+          "DistrictId": 11,
+          "DetailUrl": "/ho-chi-minh/synthetic-branch-0"
+        }
+      ]
+    },
+    {
+      "Id": 990101,
+      "DistrictId": 11,
+      "DetailUrl": "/ho-chi-minh/synthetic-1",
+      "SubItems": []
+    },
+    {
+      "Id": 990102,
+      "DistrictId": 11,
+      "DetailUrl": "/ho-chi-minh/synthetic-2",
+      "SubItems": []
+    }
+  ]
+}

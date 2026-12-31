@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "description": "District registry. Add a district by appending an entry here; no Python change is required. Foody district IDs are source identifiers, not district numbers, and are not contiguous.",
+  "default_district_id": 12,
+  "defaults": {
+    "city": "Thành phố Hồ Chí Minh",
+    "data_source": "foody",
+    "source_province_id": 217,
+    "status": "planned",
+    "paths": {
+      "database": "data/districts/{district_id}/foody.sqlite",
+      "exports": "data/districts/{district_id}/exports",
+      "raw_cache": "data/districts/{district_id}/raw_authenticated",
+      "public_raw_cache": "data/districts/{district_id}/raw",
+      "crawl_metadata": "data/districts/{district_id}/crawl_metadata.json",
+      "stop_file": "data/districts/{district_id}/STOP_CRAWL",
+      "reports": "reports/districts/{district_id}",
+      "processed": "data/processed/{district_id}",
+      "snapshots": "data/snapshots/{district_id}"
+    },
+    "crawl": {
+      "delay_seconds": 3.0,
+      "max_images_per_venue": 5,
+      "max_pages": 10000,
+      "no_gallery": true,
+      "no_images": true
+    },
+    "identity": {
+      "venue_namespace": "foody",
+      "review_namespace": "foody",
+      "user_namespace": "foody",
+      "user_hash_key_file": "data/.user_hmac_key"
+    }
+  },
+  "districts": [
+    {
+      "district_id": 12,
+      "name": "Quận 10",
+      "status": "locked",
+      "dataset_version": {
+        "static": "data/processed/12/static_1c0b70600a3b78a1",
+        "temporal": "data/processed/12/temporal_dff86274969f9080"
+      },
+      "paths": {
+        "raw_cache": "data/raw_authenticated",
+        "public_raw_cache": "data/raw"
+      }
+    },
+    {
+      "district_id": 11,
+      "name": "Quận 9 (cũ, pilot)",
+      "status": "legacy_unavailable",
+      "paths": {
+        "database": "data/foody.sqlite",
+        "exports": "data/exports",
+        "raw_cache": "data/raw_authenticated",
+        "public_raw_cache": "data/raw",
+        "reports": "reports/legacy_district_11"
+      }
+    },
+    {"district_id": 1, "name": "Quận 1", "status": "collected"},
+    {"district_id": 5, "name": "Quận 3", "status": "collected"},
+    {"district_id": 15, "name": "Quận Bình Thạnh", "status": "collected"},
+    {"district_id": 17, "name": "Quận Phú Nhuận", "status": "collected"},
+    {"district_id": 693, "name": "TP. Thủ Đức", "status": "planned"}
+  ]
+}

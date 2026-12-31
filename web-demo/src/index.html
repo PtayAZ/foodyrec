@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Gợi ý quán ăn & cà phê</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Gợi ý quán ăn &amp; cà phê</h1><p>Quận 1, 3 và 10 · dữ liệu Foody</p></header>
+<main>
+<section class="who" aria-label="Gợi ý cho ai">
+  <h2>Gợi ý cho ai?</h2>
+  <div class="chips" id="profiles"></div>
+  <div id="guest" hidden>
+    <label for="find">Chọn vài quán bạn thích</label>
+    <input id="find" type="search" autocomplete="off" placeholder="Tìm theo tên quán hoặc địa chỉ">
+    <ul id="found"></ul>
+  </div>
+  <h3 id="history-title"></h3>
+  <ul class="history" id="history"></ul>
+  <button class="link" id="more-history" hidden></button>
+</section>
+<form class="filters" id="filters" aria-label="Bộ lọc">
+  <fieldset><legend>Quận</legend><div class="chips" id="districts"></div></fieldset>
+  <fieldset><legend>Loại quán</legend><div class="chips" id="kinds"></div></fieldset>
+  <label>Giá<select id="budget"></select></label>
+  <label>Sắp xếp<select id="sort"></select></label>
+  <label id="model-box">Mô hình<select id="model"></select></label>
+</form>
+<div class="summary"><h2>Quán được gợi ý</h2><p id="summary" aria-live="polite">Đang tải dữ liệu…</p>
+<p class="hint" id="hint"></p></div>
+<ol class="venues" id="venues"></ol>
+<button id="more" hidden>Xem thêm 10 quán</button>
+</main>
+<footer>Ảnh và trích bình luận thuộc về người đăng trên Foody, chỉ dùng để minh họa;
+bấm tên quán để xem trang gốc. Điểm và số đánh giá tính trên phần dữ liệu đã thu thập, có thể khác trang Foody hiện nay.</footer>
+<script src="app.js"></script>
+</body>
+</html>

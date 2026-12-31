@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/enoche/BM3",
+  "commit": "ef82a333823ae01ac5964039720f697532b40ea3",
+  "files_sha256": {
+    "src/models/bm3.py": "ca637b3975e623a69992dcfc1ce881b21b28b333564972f1f6200fd7a68150d0",
+    "src/common/abstract_recommender.py": "89f564d53922ca373b75ab5774faa2c48d48375e2737e4e524e7aaf51c29c897",
+    "src/common/loss.py": "0a49729a46f85676a37206c848f2c2b781b1547f09ef00fca257a8f93cc7d063",
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "src/configs/model/BM3.yaml": "5c98c8082baf6daa178ec69d8224ccce59ac9aa060af3822f2d2c02cf1d49cc7"
+  },
+  "local_changes": "Original files unchanged. Compatibility implemented by subclass in foodyrec."
+}

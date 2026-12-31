@@ -1,0 +1,12 @@
+{
+  "name": "final_q10_tmlp_bm3",
+  "title": "Final test Quận 10: TMLP đầy đủ và BM3, 5 ảnh/quán, 3 seed, 300 epoch cố định",
+  "protocol": "static",
+  "entries": [
+    {"label": "BM3", "model": "bm3", "images_per_item": 5, "seeds": [42, 43, 44], "epochs": 300, "early_stopping": false},
+    {"label": "TMLP", "model": "tmlp", "variant": "full", "images_per_item": 5, "seeds": [42, 43, 44], "epochs": 300, "early_stopping": false}
+  ],
+  "require_same_features": ["BM3", "TMLP"],
+  "paired_tests": [["TMLP", "BM3"]],
+  "paired_metrics": ["ndcg@10", "recall@10", "ndcg@20", "recall@20"]
+}

@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/jessicahuang0163/TMLP",
+  "commit": "e68767796699dc54d4dd6123d0e624b31914a890",
+  "files_sha256": {
+    "src/models/TMLP.py": "17cbc9a36e94574416c76567c5dbc715de1c4f93a2e073c944539332cea20c93",
+    "src/utils/graphmlp.py": "af4b6ad37470b5bc9202ea955bfcb56a8ef6863c741fea721f6ca7f74d3b9395",
+    "src/utils/tools.py": "a3eab7193c8a2d04a77bc3c31453dfd1abaf373ff59118c80447351e5f4fa6dc",
+    "src/utils/tps.py": "e61b28b3209659b116f1b3ea6dfc51534647ef0be3e4b94af46f4a73a074af37",
+    "src/configs/model/TMLP.yaml": "eb12927d85e3d4cf01217905edf86fa9eb2928ee54f368a231c60dd7123fabb6",
+    "README.md": "2c24ee75a34a1d27193b5f0f34e20e38e8af2ee60d653727e6b235f0ddc39e0a"
+  },
+  "license_note": "No LICENSE file identified at repository root. Source retained for local academic experiment with attribution; redistribution permission not asserted."
+}

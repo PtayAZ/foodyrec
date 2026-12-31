@@ -1,0 +1,16 @@
+{
+  "name": "validation_i5_3seeds",
+  "title": "So sánh validation chính: 5 ảnh/quán, 3 seed, ngân sách cố định 300 epoch",
+  "protocol": "static",
+  "entries": [
+    {"label": "Popularity", "kind": "popularity"},
+    {"label": "Graph 3 bước", "kind": "graph"},
+    {"label": "Cosine text+ảnh", "model": "embedding", "images_per_item": 5},
+    {"label": "BPR-MF", "model": "bpr", "seeds": [42, 43, 44], "epochs": 300, "early_stopping": false},
+    {"label": "BM3", "model": "bm3", "images_per_item": 5, "seeds": [42, 43, 44], "epochs": 300, "early_stopping": false},
+    {"label": "TMLP", "model": "tmlp", "variant": "full", "images_per_item": 5, "seeds": [42, 43, 44], "epochs": 300, "early_stopping": false}
+  ],
+  "require_same_features": ["Cosine text+ảnh", "BM3", "TMLP"],
+  "paired_tests": [["TMLP", "BM3"], ["BM3", "BPR-MF"], ["TMLP", "BPR-MF"], ["BPR-MF", "Graph 3 bước"]],
+  "paired_metrics": ["ndcg@10", "recall@10", "ndcg@20", "recall@20"]
+}

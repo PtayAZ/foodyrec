@@ -1,0 +1,15 @@
+{
+  "name": "main_comparison",
+  "description": "Main validation comparison: BPR, content cosine, BM3 and TMLP with 5 images per venue, 3 seeds, fixed 300-epoch budget, best validation nDCG@10 checkpoint. Works for any scope (override with --district-id / --district-ids).",
+  "scope": {"district_id": 12},
+  "protocol": "static",
+  "seeds": [42, 43, 44],
+  "defaults": {"epochs": 300, "batch_size": 256, "threads": 4, "disable_early_stopping": true, "images_per_item": 5},
+  "runs": [
+    {"model": "bpr"},
+    {"model": "embedding"},
+    {"model": "bm3"},
+    {"model": "tmlp", "variant": "full"}
+  ],
+  "report_spec": "configs/comparisons/validation_i5_3seeds.json"
+}

@@ -1,0 +1,4 @@
+# Optional demo UI. Install into .venv-models (needs torch for BPR/BM3/TMLP scoring):
+#   .venv-models\Scripts\python.exe -m pip install -r requirements\demo.txt
+# Not installed by default; the same logic is available without it via `run.cmd recommend`.
+streamlit>=1.40,<2

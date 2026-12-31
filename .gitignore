@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.venv-models/
+.env
+/data/
+/artifacts/
+*.sqlite*
+third_party/*/*
+!third_party/*/UPSTREAM.json
+web-demo/site/
+/reports/

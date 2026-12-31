@@ -1,0 +1,18 @@
+{
+  "name": "tmlp_ablation",
+  "title": "Ablation TMLP (validation, 3 seed, 300 epoch cố định)",
+  "protocol": "static",
+  "entries": [
+    {"label": "TMLP đầy đủ (i5)", "model": "tmlp", "variant": "full", "images_per_item": 5, "seeds": [42, 43, 44], "epochs": 300, "early_stopping": false},
+    {"label": "Không TPS (i5)", "model": "tmlp", "variant": "no_tps", "images_per_item": 5, "seeds": [42, 43, 44], "epochs": 300, "early_stopping": false},
+    {"label": "Không topology loss (i5)", "model": "tmlp", "variant": "no_topology_loss", "images_per_item": 5, "seeds": [42, 43, 44], "epochs": 300, "early_stopping": false},
+    {"label": "Chỉ văn bản (i5)", "model": "tmlp", "variant": "text_only", "images_per_item": 5, "seeds": [42, 43, 44], "epochs": 300, "early_stopping": false},
+    {"label": "Chỉ ảnh (i5)", "model": "tmlp", "variant": "image_only", "images_per_item": 5, "seeds": [42, 43, 44], "epochs": 300, "early_stopping": false},
+    {"label": "TMLP đầy đủ (i1)", "model": "tmlp", "variant": "full", "images_per_item": 1, "seeds": [42, 43, 44], "epochs": 300, "early_stopping": false}
+  ],
+  "require_same_features": ["TMLP đầy đủ (i5)", "Không TPS (i5)", "Không topology loss (i5)", "Chỉ văn bản (i5)", "Chỉ ảnh (i5)"],
+  "paired_tests": [["TMLP đầy đủ (i5)", "Không TPS (i5)"], ["TMLP đầy đủ (i5)", "Không topology loss (i5)"],
+                   ["TMLP đầy đủ (i5)", "Chỉ văn bản (i5)"],
+                   ["TMLP đầy đủ (i5)", "Chỉ ảnh (i5)"], ["TMLP đầy đủ (i5)", "TMLP đầy đủ (i1)"]],
+  "paired_metrics": ["ndcg@10", "recall@20"]
+}
